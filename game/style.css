@@ -1,0 +1,51 @@
+/* style.css — a cold pass at a glance: dark rock, bright @, red intent. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #0b1118; color: #d7e3ee;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+#frame { width: 1280px; height: 800px; margin: 0 auto; padding: 14px 18px; overflow: hidden; }
+header { display: flex; align-items: baseline; gap: 18px; }
+h1 { margin: 0; font-size: 30px; letter-spacing: 3px; color: #f2c14e; }
+#subtitle { color: #9fb6c9; font-size: 15px; }
+#layout { display: flex; gap: 16px; margin-top: 10px; }
+#mapwrap { flex: 0 0 760px; }
+#map {
+  margin: 0; padding: 10px 12px; background: #101a24; border: 2px solid #33506b;
+  font-size: 19px; line-height: 1.12; letter-spacing: 2px; white-space: pre;
+}
+#map span { opacity: 0.72; }
+#map span.here { opacity: 1; }
+#banner { margin-top: 8px; color: #f2c14e; font-size: 16px; min-height: 22px; }
+#legend { color: #8fa9bd; font-size: 13px; line-height: 1.45; }
+#panel { flex: 1; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.45; }
+#panel > div { background: #101a24; border: 1px solid #2b4359; padding: 9px 12px; }
+.strong { color: #ffffff; font-weight: 700; }
+#quest { color: #f2c14e; }
+#clue { color: #bfe3c0; }
+#encounter { border-color: #8a4b2a; background: #1d1610; }
+#log { color: #a9c0d4; font-size: 14px; min-height: 118px; }
+.dim { color: #8fa9bd; }
+.threat-text { color: #ff7a66; font-weight: 700; }
+footer { margin-top: 10px; font-size: 14px; line-height: 1.5; color: #c6d6e4; }
+#credits { color: #8fa9bd; }
+.player { color: #ffffff; background: #b3541e; font-weight: 700; }
+.foe { color: #ff7a66; font-weight: 700; }
+.threat { color: #ff5347; font-weight: 700; }
+.rock { color: #5d7488; }
+.pine { color: #4f9d69; }
+.ice { color: #9fd8ef; }
+.snow { color: #e8f2f8; }
+.drift { color: #b9cddd; }
+.scree { color: #d99a4e; }
+.door { color: #f2c14e; }
+.gate-ice { color: #bfeaff; background: #1d4b63; font-weight: 700; }
+.gate-dark { color: #ffe9a3; background: #3a2f10; font-weight: 700; }
+.gate-chasm { color: #ffb37a; background: #4d2a12; font-weight: 700; }
+.shrine, .relic { color: #ffd94d; font-weight: 700; }
+.curse { color: #d38cff; font-weight: 700; }
+.item { color: #7ee2a0; font-weight: 700; }
+.avalanche { color: #ffffff; background: #54687c; }
+.flood { color: #6fc3ff; }
+.storm { color: #ffe066; background: #4a3d12; }
+.floor { color: #71879a; }

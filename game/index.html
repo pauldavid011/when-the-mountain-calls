@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — The Ninth Bell</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="frame">
+  <header>
+    <h1>WHEN THE MOUNTAIN CALLS</h1>
+    <div id="subtitle">The Ninth Bell · an ASCII roguelike of gear, intent, and the changed way back</div>
+  </header>
+  <section id="layout">
+    <div id="mapwrap">
+      <pre id="map" aria-label="ASCII map of the nine-region mountain pass"></pre>
+      <div id="banner"></div>
+      <div id="legend">@ you · g goat · h hound · e ice sprite · W warden · B beast · ! threatened ·
+        I/D/C gear gates · Y shrine · * relic · &amp; curse · T pine · ~ ice · : deep snow · ^ scree · A avalanche</div>
+    </div>
+    <aside id="panel">
+      <div id="seed" class="strong"></div>
+      <div id="region" class="strong"></div>
+      <div id="quest"></div>
+      <div id="clue"></div>
+      <div id="vitals" class="strong"></div>
+      <div id="gear"></div>
+      <div id="encounter"></div>
+      <div id="log"></div>
+    </aside>
+  </section>
+  <footer>
+    <div id="controls">Move: arrows / WASD / HJKL + diagonals Y U B N · bump a foe to hit ·
+      <b>B</b> Brace · <b>F</b> Focus Shove · <b>T</b> Throw stone · <b>1-4</b> gear active ·
+      <b>X</b> drop gear · <b>.</b> wait · <b>R</b> restart seed · <b>N</b> new seed</div>
+    <div id="credits">Art: original ASCII and CSS by the maker; no external asset pack or library used.
+      An original roguelike, built for the make.fun bounty “When the Mountain Calls: The ASCII Roguelike”.</div>
+  </footer>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
